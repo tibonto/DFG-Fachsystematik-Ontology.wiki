@@ -1,4 +1,3 @@
-# 2024-06-14 DFG Fachsystematik - Shared Notes
 
 ## Participants
   - Susanne Arndt
